@@ -1,0 +1,356 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMD - Resume & Blog Script Documantion</title>
+    <meta name="description"
+        content="An easy-to-use web application with a stylish design that you can publish and manage your professional or hobby work over the internet.">
+    <link rel="canonical" href="https://www.bmdcode.dev/resume-template/documantion/">
+    <link rel="stylesheet" href="style.css">
+    <script src="jquery.js"></script>
+</head>
+
+<body>
+    <!-- Navbar  -->
+    <div class="navbar">
+        <div class="name"><strong>B.M.D</strong>CODE</div>
+        <div class="btn-list">
+            <button class="menu-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 27 15.75">
+                    <g id="Icon_ionic-ios-menu" data-name="Icon ionic-ios-menu" transform="translate(-4.5 -10.125)">
+                        <path id="Path_14" data-name="Path 14"
+                            d="M30.375,12.375H5.625A1.128,1.128,0,0,1,4.5,11.25h0a1.128,1.128,0,0,1,1.125-1.125h24.75A1.128,1.128,0,0,1,31.5,11.25h0A1.128,1.128,0,0,1,30.375,12.375Z" />
+                        <path id="Path_15" data-name="Path 15"
+                            d="M30.375,19.125H5.625A1.128,1.128,0,0,1,4.5,18h0a1.128,1.128,0,0,1,1.125-1.125h24.75A1.128,1.128,0,0,1,31.5,18h0A1.128,1.128,0,0,1,30.375,19.125Z" />
+                        <path id="Path_16" data-name="Path 16"
+                            d="M30.375,25.875H5.625A1.128,1.128,0,0,1,4.5,24.75h0a1.128,1.128,0,0,1,1.125-1.125h24.75A1.128,1.128,0,0,1,31.5,24.75h0A1.128,1.128,0,0,1,30.375,25.875Z" />
+                    </g>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="title">Resume & Blog Script</div>
+            <div class="description">
+                An easy-to-use web application with a stylish design that you can publish and manage your professional
+                or hobby work over the internet.
+            </div>
+        </header>
+        <div class="row-container">
+            <!-- Navigation List -->
+            <div class="navigation-list">
+                <a href="#" class="section-btn" data-name="how-to-start">
+                    <div class="item">Getting started</div>
+                </a>
+                <a href="#" class="section-btn" data-name="admin-dashboard">
+                    <div class="item">Admin Dashboard</div>
+                </a>
+                <a href="#" class="section-btn" data-name="email-and-password">
+                    <div class="item">Email and Password</div>
+                </a>
+                <a href="#" class="section-btn" data-name="profile-and-resume">
+                    <div class="item">Profile And Resume</div>
+                </a>
+                <a href="#" class="section-btn" data-name="category">
+                    <div class="item">Category</div>
+                </a>
+                <a href="#" class="section-btn" data-name="portfolio">
+                    <div class="item">Portfolio</div>
+                </a>
+                <a href="#" class="section-btn" data-name="blog">
+                    <div class="item">Blog</div>
+                </a>
+                <a href="#" class="section-btn" data-name="comment">
+                    <div class="item">Comment</div>
+                </a>
+                <a href="#" class="section-btn" data-name="message">
+                    <div class="item">Message</div>
+                </a>
+                <a href="#" class="section-btn" data-name="settings">
+                    <div class="item">Settings</div>
+                </a>
+            </div>
+
+            <!-- Content -->
+            <div class="content">
+
+                <!-- Getting started -->
+                <section class="section-show" id="how-to-start">
+                    <div class="section-title">
+                        <h1>Getting Started</h1>
+                    </div>
+                    <p>Thank you for purchasing our product and supporting me. If you have any questions, you can contact me via example@gmail.com .</p>
+                    <h2>Placing the files</h2>
+                    <p>Firstly, upload the 'BMDCv' folder in the zip file you have downloaded to the main folder or
+                        subfolder of the server you want to install. And extract all files in this folder. The folder
+                        you want to upload should look like this:</p>
+                    <img src="image/folder-preview.jpg" alt="">
+                    <div class="img-extension">The folder where the files are installed</div>
+                    <h2>Editing the page's extension</h2>
+                    <p>After uploading the files to the desired folder, we need to specify the location of these files.
+                        If the file is in the main folder of your server, do not change this field. If you are opening
+                        the files in a subfolder, you need to write the name of this folder. For example, if the name of
+                        the folder you uploaded is <b>'resume-template'</b>, you should correct the extension as
+                        follows:</p>
+                    <img src="image/folder-extension.jpg" alt="">
+                    <div class="img-extension">/system/config.php</div>
+                    <p>For this, we open the config.php file in the <b>'system'</b> folder in the text editor and write
+                        the
+                        required folder name in the line mentioned above.</p>
+                    <p>If your extension is <b>http</b>, change the <b>https</b> part on the same line. Otherwise your
+                        page will not work properly.</p>
+                    <h2>Database setup</h2>
+                    <p>Open MySql database manager and create a new database. Password when creating
+                        Save the usernames somewhere, we'll need them.
+                    </p>
+                    <img src="image/new-database.jpg" alt="">
+                    <div class="img-extension">Build a new database</div>
+                    <p>After creating a new database, import the file named <b>'database.sql'</b> that you have
+                        downloaded. If
+                        the process is successful, let's move on to the next step.</p>
+                    <img src="image/database-import.jpg" alt="">
+                    <div class="img-extension">Importing a database file</div>
+                    <h2>Database connection</h2>
+                    <p>Open the <b>'db-connect.php'</b> file in the <b>system</b> folder you have uploaded to the server
+                        with a text
+                        editor. And fill in the lines specified at the bottom in order.</p>
+                    <img src="image/database-connect.jpg" alt="">
+                    <div class="img-extension">/system/db-connect.php</div>
+                    <p>We run our site in the browser to see if the operations are successful.</p>
+                    <img src="image/website-home.jpg" alt="">
+                    <div class="img-extension">Home page</div>
+                </section>
+
+                <!-- Admin Dashboard -->
+                <section id="admin-dashboard">
+                    <div class="section-title">
+                        <h1>Admin Dashboard</h1>
+                    </div>
+                    <p>
+                        The admin control panel is a section that only the administrator can access, where you can see
+                        the number of visitors to your page and add new content. To access this section, you must select
+                        the user icon at the bottom right of the page and click the login button.
+                    </p>
+                    <p>
+                        After that, if you are not logged in, it will redirect you to the login page. on the login page
+                        you must enter your e-mail address and password. if you have not yet logged in and your password
+                        has not changed, enter the e-mail and password we registered earlier as follows.
+                    </p>
+                    <p>
+                        <strong>E-Mail:</strong> admin@gmail.com <br>
+                        <strong>Password:</strong> 1234556789
+                    </p>
+                    <img src="image/login.jpg" alt="">
+                    <div class="img-extension">Login page</div>
+                    <p>
+                        If the login is successful, it will redirect you to the homepage of the admin panel, which looks
+                        like the one below.
+                    </p>
+                    <img src="image/admin-dashboard.jpg" alt="">
+                    <div class="img-extension">Admin dashboard</div>
+                </section>
+
+                <!-- Email And Password -->
+                <section id="email-and-password">
+                    <div class="section-title">
+                        <h1>Email And Password Change</h1>
+                    </div>
+                    <p>If the installation of the page has been completed successfully, there are some adjustments to be
+                        made first. For your security, you should change your e-mail address and password before using
+                        the page. First of all, you must go to the admin panel.</p>
+                    <h2>Email Change</h2>
+                    <p>
+                        For this you need to select the e-mail change section from the profile settings. Then you must
+                        enter your old e-mail and password, then your new e-mail address and click the save button.
+                    </p>
+                    <img src="image/change-email.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/profile - E-Mail Change</div>
+                    <h2>Password Change</h2>
+                    <p>As with e-mail, this is done in the password change section from the profile settings. </p>
+                    <img src="image/change-password.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/profile - Password Change</div>
+                </section>
+
+                <!-- Profile And Resume -->
+                <section id="profile-and-resume">
+                    <div class="section-title">
+                        <h1>Profile And Resume</h1>
+                    </div>
+                    <h2>Profile Manage</h2>
+                    <p>Here you can change your profile picture, name and occupation.</p>
+                    <img src="image/profile.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/profile - Profile Edit</div>
+                    <h2>Resume Manage</h2>
+                    <p>You can organise more detailed information about yourself here</p>
+                    <img src="image/edit-about.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/profile - Resume Edit</div>
+                    <p>You can add and delete your work experience and skills as a percentage</p>
+                    <img src="image/add-skill.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/profile - Resume Edit</div>
+                    <p>You can easily add and delete the services you offer with descriptions</p>
+                    <img src="image/add-service.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/profile - Resume Edit</div>
+                </section>
+
+                <!-- Category -->
+                <section id="category">
+                    <div class="section-title">
+                        <h1>Category</h1>
+                    </div>
+                    <h2>Category Add</h2>
+                    <p>Before adding projects and blogs, a category should be added. To add a category, you need to
+                        click the add button on the categories page.</p>
+                    <img src="image/category.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/category</div>
+                    <p>Then you need to fill in the page that appears completely. Category type lets you choose whether
+                        your category is for blog posts or for your portfolio</p>
+                    <img src="image/category-add.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/add-category</div>
+                    <p>If you want to edit your category, click on the options button of the category you want to change
+                        on the categories page and select edit</p>
+                </section>
+
+                <!-- Portfolio -->
+                <section id="portfolio">
+                    <div class="section-title">
+                        <h1>Portfolio</h1>
+                    </div>
+                    <h2>Project Add</h2>
+                    <p>If you want to add a new item to your portfolio, click the add button on the portfolio page.</p>
+                    <img src="image/portfolio.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/portfolio</div>
+                    <p>Then fill in the following page completely.</p>
+                    <img src="image/add-project.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/add-project</div>
+                    <p>if you want to edit the item, click on the options button of an item you want on the portfolio
+                        page and select edit</p>
+                </section>
+
+                <!-- Blog -->
+                <section id="blog">
+                    <div class="section-title">
+                        <h1>Blog</h1>
+                    </div>
+                    <h2>Blog Add</h2>
+                    <p>If you want to add a new item to your blog, click the add button on the blog page.</p>
+                    <img src="image/blog.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/blog</div>
+                    <p>Then fill in the following page completely.</p>
+                    <img src="image/add-blog.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/add-blog</div>
+                    <p>If you want to edit the item, click on the options button of an item you want on the blog
+                        page and select edit</p>
+                </section>
+
+                <!-- Comment -->
+                <section id="comment">
+                    <div class="section-title">
+                        <h1>Comment</h1>
+                    </div>
+                    <p>You can manage comments made by your visitors on your blog and projects. You can accept, correct
+                        or reject them. You can also provide feedback. To delete unwanted comments, select the three
+                        dots at the top right of the comments and click the delete button.</p>
+                    <img src="image/comment.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/comment</div>
+                </section>
+
+                <!-- Message -->
+                <section id="message">
+                    <div class="section-title">
+                        <h1>Message</h1>
+                    </div>
+                    <p>You can read and reply to messages sent to you. Click on the message box to mark the messages as
+                        read. To reply, click on the message icon at the bottom right and it will direct you to a
+                        message application where you can reply. To delete, select the three dots at the top right of
+                        the message box and click the delete button.</p>
+                    <img src="image/message.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/message</div>
+                </section>
+
+                <!-- Settings -->
+                <section id="settings">
+                    <div class="section-title">
+                        <h1>Settings</h1>
+                    </div>
+                    <h2>General Setting</h2>
+                    <p>You can change the icon and background image of your page.</p>
+                    <img src="image/general-setting.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/setting - General Setting</div>
+                    <h2>Social Setting</h2>
+                    <p>You can add links for your visitors to reach your social media accounts. For this, first select
+                        the icon of the social media account you want to add the link to, then paste the link.</p>
+                    <img src="image/social-setting.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/setting - Social Setting</div>
+                    <h2>Contact Setting</h2>
+                    <p>You can easily edit the contact section of your page here. </p>
+                    <img src="image/contact-setting.jpg" alt="">
+                    <div class="img-extension">https://www.example.com/setting - Contact Setting</div>
+                </section>
+            </div>
+        </div>
+        <footer>
+
+        </footer>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="nav">
+            <div class="title"><strong>B.M.D</strong>CODE</div>
+        </div>
+        <div class="nav-list">
+            <a href="#" class="section-btn" data-name="how-to-start">
+                <div class="item">Getting started</div>
+            </a>
+            <a href="#" class="section-btn" data-name="admin-dashboard">
+                <div class="item">Admin Dashboard</div>
+            </a>
+            <a href="#" class="section-btn" data-name="email-and-password">
+                <div class="item">Email and Password</div>
+            </a>
+            <a href="#" class="section-btn" data-name="profile-and-resume">
+                <div class="item">Profile And Resume</div>
+            </a>
+            <a href="#" class="section-btn" data-name="category">
+                <div class="item">Category</div>
+            </a>
+            <a href="#" class="section-btn" data-name="portfolio">
+                <div class="item">Portfolio</div>
+            </a>
+            <a href="#" class="section-btn" data-name="blog">
+                <div class="item">Blog</div>
+            </a>
+            <a href="#" class="section-btn" data-name="comment">
+                <div class="item">Comment</div>
+            </a>
+            <a href="#" class="section-btn" data-name="message">
+                <div class="item">Message</div>
+            </a>
+            <a href="#" class="section-btn" data-name="settings">
+                <div class="item">Settings</div>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        $('.section-btn').on('click', function () {
+            var id = $(this).attr('data-name');
+            $('.section-show').removeClass('section-show');
+            $('#' + id).addClass('section-show');
+            $('body').scrollTop(0);
+            $('.sidebar').removeClass('show-sidebar');
+        })
+
+        $('.menu-btn').on('click', function () {
+            $('.sidebar').toggleClass('show-sidebar');
+        })
+    </script>
+
+</body>
+
+</html>

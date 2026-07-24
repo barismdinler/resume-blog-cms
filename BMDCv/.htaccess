@@ -1,0 +1,9 @@
+#Yönlendirmeleri aktif eder
+RewriteEngine on
+
+#SEO URL OLUŞTURMA
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php
+
+RewriteRule ^([0-9a-zA-Z-_]+)$  index.php?page_url=$1 [QSA,L] 
