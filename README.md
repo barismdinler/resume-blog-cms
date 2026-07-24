@@ -3,7 +3,7 @@
 PHP (PDO) ve MySQL üzerine kurulu, admin panelli bir içerik yönetim sistemi. Portfolyo, blog, kategori, yorum ve mesaj modüllerini tek bir panelden yöneten, AJAX tabanlı bir web uygulaması.
 
 <p align="center">
-  <img src="screenshots/homepage.jpg" width="90%" alt="Ana Sayfa" />
+  <img src="Documantion/image/website-home.jpg" width="90%" alt="Ana Sayfa" />
 </p>
 
 ---
@@ -48,11 +48,11 @@ Statik bir CV/portfolyo sitesi yerine, veritabanı destekli, admin panelden içe
 ## Ekran Görüntüleri
 
 <p align="center">
-  <img src="screenshots/admin-dashboard.jpg" width="90%" alt="Admin Dashboard" />
+  <img src="Documantion/image/admin-dashboard.jpg" width="90%" alt="Admin Dashboard" />
 </p>
 
 <p align="center">
-  <img src="screenshots/portfolio.jpg" width="90%" alt="Portfolyo Yönetimi" />
+  <img src="Documantion/image/portfolio.jpg" width="90%" alt="Portfolyo Yönetimi" />
 </p>
 
 ---
